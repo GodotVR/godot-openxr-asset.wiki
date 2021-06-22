@@ -1,1 +1,2 @@
-Welcome to the wiki, this is a placeholder, don't worry, it will be replaced soon :)
+For help on the OpenXR plugin, please visit https://github.com/GodotVR/godot_openxr/wiki in the main source repo.
+
